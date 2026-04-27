@@ -2,13 +2,13 @@
 
 ![Dashboard Preview](https://github.com/tiagodalmeida87/analise-vendas-eletronicos-b2b/blob/main/img/Dashboard%20-%20An%C3%A1lise%20de%20Vendas%202023%20e%202024.jpg)
 
-[Acesse aqui a análise](https://1drv.ms/x/c/97140fdb9cdd1ae3/IQDaOm53MRk5TrpxjPO2rKeIAbDXJowU0keCgPPQ3spdLj4?e=8rQnPt)
-
 ---
 
 ## 📌 Visão Geral
 
 Este projeto apresenta uma empresa do setor de **comercialização de produtos eletrônicos** enfrenta desafios para entender melhor seu desempenho comercial entre os anos de **2023 e 2024** voltados a **grandes clientes corporativos (B2B)**. A análise foi desenvolvida para apoiar decisões estratégicas da liderança comercial, permitindo visualizar de forma clara e intuitiva os principais indicadores de performance (KPIs), permitindo visualizar tendências, identificar os principais drivers de receita e avaliar a performance da equipe de vendas e distribuição regional.
+
+[Acesse aqui a análise](https://1drv.ms/x/c/97140fdb9cdd1ae3/IQDaOm53MRk5TrpxjPO2rKeIAbDXJowU0keCgPPQ3spdLj4?e=8rQnPt)
 
 ---
 
@@ -167,11 +167,11 @@ Os insights gerados permitem direcionar ações estratégicas mais assertivas, a
 
 As seguintes evoluções seriam realizadas:
 
-📊 Criação de dashboard interativo (Power BI, Tableau ou Google Looker Studio)
-🔮 Modelos preditivos de vendas (Forecast)
-👥 Segmentação de clientes (Clusterização)
-📈 Análise de Lifetime Value (LTV)
-🔁 Análise de recompra e retenção
+📊 Criação de dashboard interativo (Power BI, Tableau ou Google Looker Studio);
+🔮 Modelos preditivos de vendas (Forecast);
+👥 Segmentação de clientes (Clusterização);
+📈 Análise de Lifetime Value (LTV);
+🔁 Análise de recompra e retenção;
 🧠 Otimização de mix de produtos baseada em margem
 
 ---
