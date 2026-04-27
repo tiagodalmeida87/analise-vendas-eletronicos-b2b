@@ -1,4 +1,4 @@
-# 📊 Análise de Vendas — Eletrônicos Corporativos - Resultados 2023 vs 2024
+# 📊 Análise de Vendas - Eletrônicos Corporativos - Resultados 2023 vs 2024
 
 ![Dashboard Preview](https://github.com/tiagodalmeida87/analise-vendas-eletronicos-b2b/blob/main/img/Dashboard%20-%20An%C3%A1lise%20de%20Vendas%202023%20e%202024.jpg)
 
@@ -167,12 +167,12 @@ Os insights gerados permitem direcionar ações estratégicas mais assertivas, a
 
 As seguintes evoluções seriam realizadas:
 
-📊 Criação de dashboard interativo (Power BI, Tableau ou Google Looker Studio);
-🔮 Modelos preditivos de vendas (Forecast);
-👥 Segmentação de clientes (Clusterização);
-📈 Análise de Lifetime Value (LTV);
-🔁 Análise de recompra e retenção;
-🧠 Otimização de mix de produtos baseada em margem
+ - 📊 Criação de dashboard interativo (Power BI, Tableau ou Google Looker Studio);
+ - 🔮 Modelos preditivos de vendas (Forecast);
+ - 👥 Segmentação de clientes (Clusterização);
+ - 📈 Análise de Lifetime Value (LTV);
+ - 🔁 Análise de recompra e retenção;
+ - 🧠 Otimização de mix de produtos baseada em margem.
 
 ---
 
