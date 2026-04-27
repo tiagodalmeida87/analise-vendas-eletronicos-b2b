@@ -1,14 +1,14 @@
 # 📊 Análise de Vendas — Eletrônicos Corporativos - Resultados 2023 vs 2024
 
-![Dashboard Preview](dashboard-analise-vendas.png)
+![Dashboard Preview](https://github.com/tiagodalmeida87/analise-vendas-eletronicos-b2b/blob/main/img/Dashboard%20-%20An%C3%A1lise%20de%20Vendas%202023%20e%202024.jpg)
+
+[Acesse aqui a análise](https://1drv.ms/x/c/97140fdb9cdd1ae3/IQDaOm53MRk5TrpxjPO2rKeIAbDXJowU0keCgPPQ3spdLj4?e=8rQnPt)
 
 ---
 
 ## 📌 Visão Geral
 
 Este projeto apresenta uma empresa do setor de **comercialização de produtos eletrônicos** enfrenta desafios para entender melhor seu desempenho comercial entre os anos de **2023 e 2024** voltados a **grandes clientes corporativos (B2B)**. A análise foi desenvolvida para apoiar decisões estratégicas da liderança comercial, permitindo visualizar de forma clara e intuitiva os principais indicadores de performance (KPIs), permitindo visualizar tendências, identificar os principais drivers de receita e avaliar a performance da equipe de vendas e distribuição regional.
-
-> **Observação:** A imagem do dashboard é ilustrativa e deve ser substituída pelo arquivo real no repositório.
 
 ---
 
